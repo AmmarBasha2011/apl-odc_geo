@@ -1,0 +1,20 @@
+{
+  "name": "odc_geo",
+  "package": "odc-geo",
+  "version": "1.0.0",
+  "title": "مكتبة odc_geo — مكتبة odc للغة APL للغة APL",
+  "description": "مكتبة odc للغة APL. كلمات عربية للغة APL تلف حزمة odc.",
+  "entry": "odc_geo_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "odc-geo"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "odc_geo"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-odc_geo"
+}
